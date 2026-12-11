@@ -1,6 +1,6 @@
-# Peptify Privacy Policy
+# Lyova Privacy Policy
 
-_Last updated: [DATE]_ · Operated by [COMPANY / YOUR NAME] · Contact: [SUPPORT EMAIL]
+_Last updated: 11 December 2026_ · Operated by Jasleen Kaur · Contact: jasleenkaur12112001@gmail.com
 
 **Summary:** Your tracking data stays on your device. We don't have accounts, we don't sell data, and we don't run ads.
 
@@ -15,10 +15,10 @@ Protocols, doses, injection sites, vials, notes and settings you enter are saved
 No name, email, location, contacts, health data, or advertising identifiers.
 
 ## Children
-Peptify is not intended for anyone under 18.
+Lyova is not intended for anyone under 18.
 
 ## Your rights
-Because your data is on your device, you control it fully: export it (CSV, Pro) or delete it by removing the app. For purchase data, contact us at [SUPPORT EMAIL].
+Because your data is on your device, you control it fully: export it (CSV, Pro) or delete it by removing the app. For purchase data, contact us at jasleenkaur12112001@gmail.com.
 
 ## Changes
 We will update this page and the date above if this policy changes.
